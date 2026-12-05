@@ -20,3 +20,4 @@ Push to GitHub → Settings → Pages → Deploy from branch `main` / root.
 - `js/components/` – reusable UI (Navbar, Footer, Cart, Modal…)
 - `js/pages/` – Home, Shop, About/Network/Quality/Contact/Legal
 - `js/App.js` – routing, cart state, app render
+# om-shanti-om
